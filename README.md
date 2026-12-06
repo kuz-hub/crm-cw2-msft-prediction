@@ -1,6 +1,6 @@
 # CRM & CM CW2: Predicting Microsoft (MSFT) Stock Prices
 
-Module: 6BUIS017W | Student ID: [your ID] | Coursework 2, Task A
+Module: 6BUIS017W | Student ID: w2054860 | Coursework 2, Task A
 
 ## Data
 - Source: Yahoo Finance via the yfinance Python package
